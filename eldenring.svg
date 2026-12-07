@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1426"/>
+      <stop offset="0.6" stop-color="#4a3424"/>
+      <stop offset="1" stop-color="#7a5a2c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd970" stop-opacity="0.85"/>
+      <stop offset="0.6" stop-color="#f2b84a" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#f2b84a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#sky)"/>
+  <!-- distant golden tree -->
+  <ellipse cx="560" cy="150" rx="230" ry="160" fill="url(#glow)"/>
+  <path d="M552 330 C548 260 545 210 556 150 L566 150 C574 210 572 260 570 330Z" fill="#e3b04b"/>
+  <g fill="none" stroke="#e3b04b" stroke-linecap="round">
+    <path d="M560 200 C520 160 470 140 430 90" stroke-width="7"/>
+    <path d="M562 180 C600 140 650 120 690 70" stroke-width="7"/>
+    <path d="M560 150 C555 110 565 70 560 30" stroke-width="6"/>
+    <path d="M545 230 C500 215 460 200 420 160" stroke-width="5"/>
+    <path d="M575 225 C620 210 660 190 700 150" stroke-width="5"/>
+  </g>
+  <g fill="#ffd970" opacity="0.8">
+    <circle cx="430" cy="90" r="34"/><circle cx="690" cy="70" r="34"/><circle cx="560" cy="35" r="30"/>
+    <circle cx="420" cy="160" r="26"/><circle cx="700" cy="150" r="26"/><circle cx="500" cy="80" r="26"/><circle cx="625" cy="70" r="28"/>
+  </g>
+  <!-- castle silhouette -->
+  <g fill="#1a1418">
+    <path d="M0 300 L60 300 L60 230 L80 230 L80 210 L95 230 L110 230 L110 270 L150 270 L150 220 L165 190 L180 220 L180 300 L240 300 L240 400 L0 400Z"/>
+  </g>
+  <!-- ground -->
+  <path d="M0 330 Q200 300 400 325 T800 315 V400 H0Z" fill="#241a16"/>
+  <path d="M0 360 Q260 335 520 360 T800 355 V400 H0Z" fill="#160f0d"/>
+  <!-- lone figure -->
+  <g fill="#0b0808">
+    <path d="M330 345 L336 312 L344 312 L350 345Z"/>
+    <circle cx="340" cy="306" r="7"/>
+    <path d="M326 318 L310 300 L314 297 L332 314Z"/>
+  </g>
+</svg>

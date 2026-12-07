@@ -1,0 +1,188 @@
+/* Video Game Museum - shared styles */
+:root {
+    --bg: #12131a;
+    --panel: #1c1e29;
+    --panel-2: #252838;
+    --text: #e8e6df;
+    --muted: #a3a2b4;
+    --accent: #f2c14e;
+    --accent-2: #5ec8e5;
+    --border: #34374a;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    line-height: 1.65;
+}
+
+header {
+    background: var(--panel);
+    border-bottom: 3px solid var(--accent);
+}
+
+.header-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.logo {
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+    font-size: 1.35rem;
+    letter-spacing: 0.06em;
+    color: var(--accent);
+    text-decoration: none;
+}
+
+nav a {
+    color: var(--text);
+    text-decoration: none;
+    margin-left: 1.25rem;
+    padding-bottom: 2px;
+    border-bottom: 2px solid transparent;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 3rem;
+}
+
+h1 { font-size: 2.4rem; margin: 0 0 0.25rem; line-height: 1.2; }
+h2 {
+    font-size: 1.5rem;
+    margin-top: 2.5rem;
+    padding-bottom: 0.3rem;
+    border-bottom: 2px solid var(--border);
+    color: var(--accent);
+}
+
+a { color: var(--accent-2); }
+
+.lead { font-size: 1.15rem; color: var(--muted); }
+
+.banner {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    margin: 1.25rem 0;
+}
+
+/* Exhibit cards on the home page */
+.exhibits {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.exhibit {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    text-decoration: none;
+    color: var(--text);
+    transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.exhibit:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+}
+
+.exhibit img { width: 100%; height: auto; display: block; }
+.exhibit .body { padding: 1rem 1.25rem 1.25rem; }
+.exhibit .hall {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--accent);
+}
+.exhibit h3 { margin: 0.2rem 0 0.4rem; font-size: 1.3rem; }
+.exhibit p { margin: 0; color: var(--muted); }
+
+/* Fact placard on game pages */
+.placard {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1rem 1.25rem;
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 0.35rem 1.25rem;
+}
+
+.placard dt { color: var(--muted); }
+.placard dd { margin: 0; }
+
+.highlights {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    padding: 0;
+    list-style: none;
+}
+
+.highlights li {
+    background: var(--panel-2);
+    border-radius: 6px;
+    padding: 0.9rem 1rem;
+}
+
+.highlights strong { display: block; color: var(--accent-2); }
+
+.back-home {
+    display: inline-block;
+    margin-top: 2.5rem;
+    padding: 0.6rem 1.2rem;
+    background: var(--accent);
+    color: #1a1a1a;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.back-home:hover { background: #ffd56e; }
+
+.game-nav {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+}
+
+footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+    padding: 1.5rem;
+    border-top: 1px solid var(--border);
+}
+
+@media (max-width: 640px) {
+    h1 { font-size: 1.9rem; }
+    nav a { margin-left: 0; margin-right: 1rem; }
+    .placard { grid-template-columns: 1fr; }
+}

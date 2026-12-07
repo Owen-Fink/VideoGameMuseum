@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <defs>
+    <radialGradient id="planet" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#e9b86a"/>
+      <stop offset="0.6" stop-color="#b9743a"/>
+      <stop offset="1" stop-color="#4a2a16"/>
+    </radialGradient>
+    <radialGradient id="moon" cx="0.35" cy="0.35" r="0.8">
+      <stop offset="0" stop-color="#c9d4e0"/>
+      <stop offset="1" stop-color="#4b5666"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="400" fill="#05060d"/>
+  <!-- stars -->
+  <g fill="#ffffff">
+    <circle cx="40" cy="30" r="1.5"/><circle cx="120" cy="80" r="1"/><circle cx="210" cy="40" r="1.5"/><circle cx="300" cy="120" r="1"/>
+    <circle cx="380" cy="30" r="2"/><circle cx="460" cy="90" r="1"/><circle cx="540" cy="20" r="1.5"/><circle cx="620" cy="60" r="1"/>
+    <circle cx="700" cy="110" r="1.5"/><circle cx="770" cy="40" r="1"/><circle cx="60" cy="180" r="1"/><circle cx="150" cy="230" r="1.5"/>
+    <circle cx="260" cy="300" r="1"/><circle cx="90" cy="350" r="1.5"/><circle cx="330" cy="370" r="1"/><circle cx="420" cy="200" r="1"/>
+    <circle cx="760" cy="200" r="1"/><circle cx="690" cy="330" r="1.5"/>
+  </g>
+  <!-- planet and moon -->
+  <circle cx="640" cy="420" r="230" fill="url(#planet)"/>
+  <path d="M440 330 Q640 300 830 340" stroke="#d9a35a" stroke-width="6" fill="none" opacity="0.35"/>
+  <circle cx="120" cy="110" r="38" fill="url(#moon)"/>
+  <!-- laser bolts -->
+  <g stroke-linecap="round" stroke-width="4">
+    <line x1="230" y1="215" x2="300" y2="195" stroke="#ff4d4d"/>
+    <line x1="340" y1="185" x2="410" y2="165" stroke="#ff4d4d"/>
+    <line x1="560" y1="150" x2="500" y2="175" stroke="#4dff7a"/>
+    <line x1="610" y1="130" x2="550" y2="155" stroke="#4dff7a"/>
+  </g>
+  <!-- fighter A (wedge-shaped, original design) -->
+  <g transform="translate(200 225) rotate(-15)">
+    <path d="M-50 0 L50 -6 L64 0 L50 6Z" fill="#d6d6dc"/>
+    <path d="M-30 -4 L-10 -34 L4 -34 L-8 -4Z" fill="#b0b0bc"/>
+    <path d="M-30 4 L-10 34 L4 34 L-8 4Z" fill="#b0b0bc"/>
+    <rect x="20" y="-3" width="16" height="6" fill="#5ec8e5"/>
+    <circle cx="-54" cy="0" r="6" fill="#ff8a3d"/>
+  </g>
+  <!-- fighter B (round-cockpit design, original) -->
+  <g transform="translate(640 120)">
+    <rect x="-36" y="-30" width="6" height="60" fill="#3d4250"/>
+    <rect x="30" y="-30" width="6" height="60" fill="#3d4250"/>
+    <rect x="-30" y="-2" width="60" height="4" fill="#5a6070"/>
+    <circle r="16" fill="#8f96a6"/>
+    <circle r="9" fill="#1a1d26"/>
+    <circle cx="0" cy="0" r="9" fill="none" stroke="#c9d0dc" stroke-width="1.5"/>
+  </g>
+  <!-- explosion -->
+  <g transform="translate(470 250)">
+    <circle r="22" fill="#ffb347" opacity="0.8"/>
+    <circle r="12" fill="#fff1b8"/>
+  </g>
+</svg>
